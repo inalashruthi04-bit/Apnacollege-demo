@@ -1,4 +1,4 @@
 # Apnacollege-demo
 This is my first git repository.
 <br>
-Author- Shruthi Inala
+Author - Shruthi(apna college)
